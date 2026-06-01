@@ -1,0 +1,6 @@
+{
+  "name": "Universe Love Animation",
+  "description": "A beautiful interactive cosmic presentation for a girlfriend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
